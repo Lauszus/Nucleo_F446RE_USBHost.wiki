@@ -7,3 +7,25 @@ Also it is possible a good idea to add "-specs=nano.specs" to you linker flags -
 Furthermore you need to rename ```main.c``` to ```main.cpp```. I would recommend doing this in the native file explorer, as if you change the name using the IDE it will actually not change the file extension, but only the name shown inside the IDE!
 
 You should be able to import my project and get it compiling. If not here are some screenshots that should help you configure it:
+
+[[images/GCC_Symbols.png]]
+
+[[images/GCC_Includes.png]]
+
+[[images/GCC_Optimization.png]]
+
+[[images/GCC_Debugging.png]]
+
+[[images/G++_Preprocessor.png]]
+
+[[images/G++_Includes.png]]
+
+[[images/G++_Optimization.png]]
+
+[[images/G++_Debugging.png]]
+
+[[images/Linker_General.png]]
+
+[[images/Linker_Miscellaneous.png]]
+
+[[images/C_C++_General_Paths_and_Symbols_Source_Location.png]]
